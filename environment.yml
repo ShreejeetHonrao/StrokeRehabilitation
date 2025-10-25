@@ -1,0 +1,18 @@
+name: strokerehabilitation
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - jupyter
+  - jupyterlab
+  - numpy
+  - matplotlib
+  - pyedflib
+  - pandas
+  - scipy
+  - nb_conda
+  - seaborn
+  - scikit-learn
+  - umap-learn
+  - tensorflow
